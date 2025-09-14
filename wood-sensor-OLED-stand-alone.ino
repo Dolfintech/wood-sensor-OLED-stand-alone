@@ -64,7 +64,7 @@ static_assert(sizeof(PT_PCT)/sizeof(PT_PCT[0]) == NPTS, "PT_PCT size mismatch");
 // Set this to your *smoothed* counts when the MD912 says 2.5%.
 // Example: -25300. Set to -25500 to keep base (Δ=0).
 #define USE_STATIC_ANCHOR 1
-const int16_t USER_C2P5 = -25300;   // <-- CHANGE THIS ONE LINE
+const int16_t USER_C2P5 = -25500;   // <-- CHANGE THIS ONE LINE
 
 // ===================== Anchor state =====================
 int16_t  g_anchorOffset = 0;   // Δ counts added to every table entry
